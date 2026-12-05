@@ -7,6 +7,8 @@ published: 2026-11-01
 duration: "13:24"
 captured: 2026-12-04
 category: learning
+source_language: English
+note_language: English
 tags: [self-education, curiosity, memory, feedback, attention, habits]
 coverage: captions-and-sampled-stills
 processing_status: processed

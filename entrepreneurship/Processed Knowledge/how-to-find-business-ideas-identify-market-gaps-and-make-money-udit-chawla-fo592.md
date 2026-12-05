@@ -3,6 +3,8 @@ title: "How To Find Business Ideas, Identify Market Gaps & Make Money | Udit Cha
 source_file: "../Raw Knowledge/how-to-find-business-ideas-identify-market-gaps-and-make-money-udit-chawla-fo592.md"
 source_url: "https://youtu.be/KmZKA_DG4-0"
 category: "entrepreneurship"
+source_language: "English + Hindi (Hinglish; mostly English)"
+note_language: "English"
 status: "processed"
 processed: "2026-12-04"
 ---

@@ -8,6 +8,8 @@ video_id: "KmZKA_DG4-0"
 captured: "2026-12-04"
 duration: "Not returned by Watch; Gemini's timestamped guide reaches approximately 89:40"
 category: "entrepreneurship"
+source_language: "English + Hindi (Hinglish; mostly English)"
+note_language: "English"
 tags: [business ideas, category creation, consumer research, Indian ingredients, brand building, startup validation]
 coverage: "Watch 0.3.2; Gemini 3.7 Flash agentic video analysis; no local frame review"
 processing_status: "processed"
@@ -26,7 +28,7 @@ processing_status: "processed"
 
 ## Coverage and provenance
 
-The Watch skill (version 0.3.2) used its configured Gemini 3.7 Flash agentic engine and returned a timestamped study guide spanning approximately 00:00–89:40. The report identifies the conversation as Raj Shamani interviewing Udit Chawla, co-founder of Wellwith. The exact duration was not returned by Watch. The title and channel were confirmed through YouTube's oEmbed metadata.
+The Watch skill (version 0.3.2) used its configured Gemini 3.7 Flash agentic engine and returned a timestamped study guide spanning approximately 00:00–89:40. A language check identified the speech as mostly English with frequent Hindi-English code-switching (Hinglish). The report identifies the conversation as Raj Shamani interviewing Udit Chawla, co-founder of Wellwith. The exact duration was not returned by Watch. The title and channel were confirmed through YouTube's oEmbed metadata.
 
 The URL was sent to Google as part of Gemini's video analysis. Gemini's report says its observations came from the video; I did not independently play the video or inspect local frames. The report did not provide a transcript or list specific missed intervals. The speaker and host's market, product, scientific, historical, and health-related claims below are recorded as claims from the conversation, not independently verified facts or advice.
 

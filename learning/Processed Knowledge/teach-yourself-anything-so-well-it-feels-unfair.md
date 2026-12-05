@@ -3,6 +3,8 @@ title: "Teach Yourself Anything So Well It Feels Unfair"
 source_file: "../Raw Knowledge/teach-yourself-anything-so-well-it-feels-unfair.md"
 source_url: "https://www.youtube.com/watch?v=1ps0SOVIX5M"
 category: "learning"
+source_language: "English"
+note_language: "English"
 status: "processed"
 processed: "2026-12-04"
 ---

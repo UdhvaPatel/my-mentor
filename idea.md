@@ -6,6 +6,22 @@ How might I turn long YouTube videos into a searchable, source-linked personal k
 
 “Capture 100% of the knowledge” is a useful ambition, but no agent can guarantee that literally. Video access, transcripts, visuals, and interpretation can all be incomplete. A better promise is: **produce a thorough, timestamped learning record, show what was covered, and mark uncertainty or gaps clearly.**
 
+## Language Support
+
+My Mentor should accept video links and questions in **English, Hindi, or Hinglish**. It should understand Hinglish as Hindi-English code-switching, including Hindi written in Devanagari or Latin script.
+
+Keep three language values distinct:
+
+- **Source language:** the language or mix of languages actually spoken in the video.
+- **Note language:** the language used to write the raw and processed notes.
+- **Response language:** the language used to answer the user's question.
+
+Detect source language from speech or transcript evidence, not from the title, channel, or the language of an AI-generated summary. A video may use more than one language; label that mix in the README Language column, for example, English + Hindi (Hinglish). Mark uncertain detection as needs-review.
+
+Default notes and replies to the language the user requests. If they do not specify one, follow the language of their prompt. Preserve meaningful Hindi terms and code-switching, and explain a term when translation would lose its meaning. Keep names, source claims, and timestamp links traceable to the original video.
+
+Future search should find relevant notes across Devanagari Hindi, Romanized Hindi/Hinglish, and English. Store transliterations or aliases where useful without replacing the original wording.
+
 ## The Idea
 
 Paste a YouTube link to an agent that has the video-watching skill. The agent creates detailed raw learning notes. Those notes are kept as the permanent record of what that source contributed. A scheduled curator then reads new notes alongside the relevant existing knowledge, keeps useful source-specific details, and updates a small set of topic pages with genuinely new insights, examples, or disagreements.
@@ -34,7 +50,7 @@ Use one primary category per video, with optional tags inside the file. Add more
 
 ## A Video’s Journey
 
-1. **Capture:** I paste a video link. The agent uses the available video-watching skill and records the title, creator or speaker when available, URL, publish date if available, and the video’s coverage limits.
+1. **Capture:** I paste a video link, optionally with a preferred note language. The agent uses the available video-watching skill and records the title, creator or speaker when available, URL, source language(s), publish date if available, and the video’s coverage limits.
 2. **Create raw notes:** Save detailed, timestamped notes under a human-readable title. Include the core ideas, explanations, examples, terms, practical takeaways, and unresolved questions. Flag transcript-only or incomplete coverage instead of implying the whole video was observed.
 3. **Categorize and index:** Choose a primary topic folder and add the source to the README table with links to its raw and processed records.
 4. **Curate:** A nightly job looks for unprocessed raw notes, reads the matching existing processed and concept pages, and decides what the video adds.
@@ -88,7 +104,7 @@ Add the 2:59 a.m. automation once a few videos have been captured and the templa
 
 - One repo with a README index.
 - A small number of topic folders, each with **Raw Knowledge**, **Processed Knowledge**, and **Concepts**.
-- One Markdown template for source notes and a lightweight template for concept pages.
+- One Markdown template for source notes with separate source-language and note-language metadata, plus a lightweight template for concept pages.
 - A manual link-to-notes flow that uses the existing video-watching skill.
 - A repeatable processing status, such as `unprocessed`, `processed`, or `needs-review`.
 - A simple duplicate check that updates concept pages only when the new source contributes something.
@@ -119,5 +135,3 @@ Add the 2:59 a.m. automation once a few videos have been captured and the templa
 - Which runtime has access to the existing YouTube skill: local Claude Code/Codex, GitHub Actions, or a split workflow?
 - Does 2:59 a.m. mean Chicago local time year-round or a fixed UTC time?
 - What should happen when a video has no usable transcript, is unavailable, or relies on important visual demonstrations?
-
-\n
