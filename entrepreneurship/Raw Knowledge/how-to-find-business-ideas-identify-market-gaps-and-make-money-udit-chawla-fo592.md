@@ -139,4 +139,4 @@ The conversation's examples include sea buckthorn, palm jaggery, Chak-hao black 
 - Which claims can legally appear on a food, supplement, cosmetic, or therapeutic product label?
 - Which recommendations are specific to Wellwith's experience and which generalize to other founders?
 
-No cross-video synthesis was included during intake. Cross-video curation is recorded in the processed synthesis and the shared [feedback loops concept](../../Concepts/feedback-loops.md).
+No cross-video synthesis was included during intake. Cross-video curation is recorded in the processed synthesis and the shared [feedback loops concept](../../learning/Concepts/feedback-loops.md).
