@@ -1,7 +1,7 @@
 ---
 title: "Feedback loops: test and update from outside evidence"
 status: "active"
-sources: 3
+sources: 4
 ---
 
 # Feedback loops: test and update from outside evidence
@@ -44,6 +44,14 @@ In the Sam Altman interview, an unproven bet is explained to an optimistic but d
 - Raw evidence: [Sam Altman video notes](../../entrepreneurship/Raw%20Knowledge/sam-altman-on-ai-revolution-superintelligence-and-future-of-humanity-fo583.md)
 - Video timestamps: [check for wishful thinking](https://www.youtube.com/watch?v=TjPPIf-M6KE&t=1546s), [release early](https://www.youtube.com/watch?v=TjPPIf-M6KE&t=1661s), [a few who love it](https://www.youtube.com/watch?v=TjPPIf-M6KE&t=1702s), [raise the bar](https://www.youtube.com/watch?v=TjPPIf-M6KE&t=1764s)
 
+### Making a first version, and what it showed
+
+The Alastair video says you cannot learn whether an idea works while it is only in your head, so you should make a bad version that embarrasses you a little. Its examples are results arriving from outside: Spider-Man ran in a comic already being cancelled and the sales figures a month later changed the publisher's mind; Virgil Abloh's first label drew accusations of plagiarism and a lawsuit, and the next brand was built on what was learned; Bob Ross's first television season was never re-aired and Ross moved to PBS.
+
+- Processed synthesis: [You are one decision away from a different life](../../personal-growth/Processed%20Knowledge/you-are-one-decision-away-from-a-different-life.md)
+- Raw evidence: [Alastair video notes](../../personal-growth/Raw%20Knowledge/you-are-one-decision-away-from-a-different-life.md)
+- Video timestamps: [make the bad version](https://www.youtube.com/watch?v=uszzQLl52q4&t=453s), [the sales figures came back](https://www.youtube.com/watch?v=uszzQLl52q4&t=109s), [the first label and the lawsuit](https://www.youtube.com/watch?v=uszzQLl52q4&t=371s), [the first season never re-aired](https://www.youtube.com/watch?v=uszzQLl52q4&t=184s)
+
 ## How the uses differ
 
 | Context | What is being checked | Useful feedback |
@@ -51,6 +59,7 @@ In the Sam Altman interview, an unproven bet is explained to an optimistic but d
 | Learning | Whether the learner can accurately explain or perform the material | An answer key, a knowledgeable reviewer, a test, or a real task |
 | Product building | Whether the product solves a real problem for a specific buyer | Trial behavior, repeat interest, reasons for purchase, and customer language |
 | Choosing a bet | Whether the reasoning is more than wishful thinking | Whether a disciplined friend's view moves, and what they object to |
+| Creative work | Whether the work finds an audience | Sales figures, critics, and what the first attempt teaches |
 
 The mechanism is similar, but the evidence is different. A learner needs correction about understanding or skill. A founder needs evidence of customer behavior and demand. Before there is any product, there may be only other people's reasoning to test against.
 
@@ -60,6 +69,8 @@ Altman does not treat other people's reactions as a verdict. Certainty is not av
 
 **My read:** this sits in tension with the learning video's call to find someone who can correct you. The difference is partly whose input counts: a result or an informed correction is not the same as general advice.
 
+The Alastair video sides with Altman here: do not let anyone talk you out of an idea you genuinely think is good ([01:54](https://www.youtube.com/watch?v=uszzQLl52q4&t=114s)). **My read:** its examples are all successes, so they cannot show how often ignoring doubters fails. What they share with the other uses is that a result, such as the sales figures ([01:49](https://www.youtube.com/watch?v=uszzQLl52q4&t=109s)), eventually settled the argument, not anyone's opinion.
+
 ## Practical rule
 
 Before consuming another source or scaling an experiment, ask: **What result would show that my current understanding or assumption is wrong?** Then choose a test that can produce that result and record what changed afterward.
@@ -68,5 +79,6 @@ Before consuming another source or scaling an experiment, ask: **What result wou
 
 - One person's reaction may be noisy or unrepresentative; feedback needs context and repetition.
 - Praise is weaker evidence than demonstrated learning, repeat use, or a result that can be checked.
-- This concept links three videos' methods. It is a cross-video synthesis, not a claim that any speaker compared learning research with startup validation.
+- This concept links four videos' methods. It is a cross-video synthesis, not a claim that any speaker compared learning research with startup validation.
+- The Alastair examples are chosen successes with unverified figures, and the video also promotes the creator's own products, so they illustrate the idea more than they test it.
 - The underlying studies and business figures in the raw notes have not been independently verified.

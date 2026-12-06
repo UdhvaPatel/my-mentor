@@ -12,7 +12,7 @@ source_language: "English"
 note_language: "English"
 tags: [identity, difference, belonging, inclusion, blind spots, empathy, immigration, journalism, resilience, disability]
 coverage: "Watch 0.3.2 local engine; manual English captions (original track) read in full; sampled stills viewed about every 6 seconds plus keyframes; audio not heard"
-processing_status: "unprocessed"
+processing_status: "processed"
 ---
 
 # What makes you special? (Mariana Atencio, TEDx)
@@ -26,7 +26,7 @@ processing_status: "unprocessed"
 | Duration | 17:46 |
 | Captured | 2026-12-05 |
 | Category | personal-growth |
-| Processing status | unprocessed |
+| Processing status | processed |
 
 ## Coverage and provenance
 

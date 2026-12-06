@@ -11,7 +11,7 @@ source_language: "English"
 note_language: "English"
 tags: [conversation, social confidence, listening, inclusion, remembering names, ending conversations]
 coverage: "Watch 0.3.2 local engine; English auto captions read in full; 50 sampled keyframes plus a few extra stills viewed; audio not heard"
-processing_status: "unprocessed"
+processing_status: "processed"
 ---
 
 # How to become someone everyone loves talking to
@@ -24,7 +24,7 @@ processing_status: "unprocessed"
 | Duration | 6:23 |
 | Captured | 2026-12-05 |
 | Category | personal-growth |
-| Processing status | unprocessed |
+| Processing status | processed |
 | Promotion | The creator advertises their own paid "21-day social confidence challenge" inside the video |
 
 ## Coverage and provenance

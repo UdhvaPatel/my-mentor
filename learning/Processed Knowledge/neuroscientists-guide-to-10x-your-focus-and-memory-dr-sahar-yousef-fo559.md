@@ -105,6 +105,7 @@ This synthesis is based on the raw note: Watch 0.3.2 local engine, automatic Eng
 ## Related concept
 
 - [Implementation intentions: decide the cue and action in advance](../Concepts/implementation-intentions.md)
+- [Sleep and wakefulness: protect the base](../../health/Concepts/sleep-and-wakefulness.md), which sets the guest's seven-hour floor beside Matthew Walker's eight.
 - Other concepts to connect as the library grows: identity-based belief, habit replacement, task switching, think time, long-form and short-form input, energy timing, and recovery.
 
 ## Source links

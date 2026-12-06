@@ -11,7 +11,7 @@ source_language: "English"
 note_language: "English"
 tags: [starting, creativity, rejection, persistence, imperfect work, Stan Lee, Bob Ross, Virgil Abloh]
 coverage: "Watch 0.3.2 local engine; English auto captions (original track) read in full; 50 sampled keyframes plus a few extra stills viewed; audio not heard"
-processing_status: "unprocessed"
+processing_status: "processed"
 ---
 
 # You are one decision away from a different life
@@ -24,7 +24,7 @@ processing_status: "unprocessed"
 | Duration | 8:02 |
 | Captured | 2026-12-05 |
 | Category | personal-growth (it could also fit entrepreneurship; the thread is starting creative work despite doubt) |
-| Processing status | unprocessed |
+| Processing status | processed |
 | Promotion | An advertisement for the creator's own editing-asset packs (alastair.space) at about 04:59 |
 
 ## Coverage and provenance

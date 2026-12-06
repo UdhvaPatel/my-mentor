@@ -12,7 +12,7 @@ source_language: "English"
 note_language: "English"
 tags: [sleep, sleep deprivation, memory, beta amyloid, testosterone, immune system, cancer, heart health, daylight saving time, wakefulness]
 coverage: "Watch 0.3.2 local engine; English auto captions (original track) read in full; 50 sampled keyframes plus a few extra stills viewed; audio not heard; selected figures checked against web search summaries"
-processing_status: "unprocessed"
+processing_status: "processed"
 ---
 
 # What happens to your body and brain if you don't get sleep
@@ -26,7 +26,7 @@ processing_status: "unprocessed"
 | Duration | 4:50 |
 | Captured | 2026-12-05 |
 | Category | health |
-| Processing status | unprocessed |
+| Processing status | processed |
 
 ## Coverage and provenance
 

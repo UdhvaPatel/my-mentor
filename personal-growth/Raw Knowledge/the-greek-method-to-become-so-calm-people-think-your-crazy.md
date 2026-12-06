@@ -11,7 +11,7 @@ source_language: "English"
 note_language: "English"
 tags: [calm, composure, fear, worst-case thinking, need for approval, workplace confrontation, Pyrrho, ataraxia]
 coverage: "Watch 0.3.2 local engine; English auto captions (original track) read in full; 50 sampled keyframes viewed; audio not heard"
-processing_status: "unprocessed"
+processing_status: "processed"
 ---
 
 # The Greek Method To Become So Calm People Think Your Crazy
@@ -26,7 +26,7 @@ The title is reproduced as published.
 | Duration | 3:37 |
 | Captured | 2026-12-05 |
 | Category | personal-growth |
-| Processing status | unprocessed |
+| Processing status | processed |
 
 ## Coverage and provenance
 
