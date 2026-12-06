@@ -24,7 +24,7 @@ processing_status: processed
 | Published | 2026-11-01 |
 | Captured | 2026-12-04 |
 | Category | learning |
-| Processing status | unprocessed |
+| Processing status | processed |
 
 ## Coverage
 

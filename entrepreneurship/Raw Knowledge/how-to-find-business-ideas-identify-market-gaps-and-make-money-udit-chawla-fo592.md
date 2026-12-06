@@ -24,7 +24,7 @@ processing_status: "processed"
 | URL | https://youtu.be/KmZKA_DG4-0 |
 | Captured | 2026-12-04 |
 | Category | entrepreneurship |
-| Processing status | unprocessed |
+| Processing status | processed |
 
 ## Coverage and provenance
 
