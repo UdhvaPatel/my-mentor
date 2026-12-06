@@ -13,7 +13,7 @@ source_language: "English"
 note_language: "English"
 tags: [attention, focus, memory, habits, identity beliefs, default mode network, digital hygiene, task switching, boredom, long-form vs short-form media, chronotypes, burnout, digital detox]
 coverage: "Watch 0.3.2 local engine; English auto captions read in full; whole-video preview thumbnails scanned; selected on-screen visuals checked; audio not heard"
-processing_status: "unprocessed"
+processing_status: "processed"
 ---
 
 # Neuroscientist's Guide To 10X Your Focus & Memory
@@ -27,7 +27,7 @@ processing_status: "unprocessed"
 | Duration | 2:55:06 |
 | Captured | 2026-12-04 |
 | Category | learning |
-| Processing status | unprocessed |
+| Processing status | processed |
 | Sponsor | Urban Platter: an ad at [02:31](https://www.youtube.com/watch?v=4Vz6L8B73i4&t=151s) and a "brought to you by" badge on screen |
 
 ## Coverage and provenance

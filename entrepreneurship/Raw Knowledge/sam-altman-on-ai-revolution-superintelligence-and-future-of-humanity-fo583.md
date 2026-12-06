@@ -13,7 +13,7 @@ source_language: "English"
 note_language: "English"
 tags: [founder judgment, conviction, non-consensus bets, scale, product launch, company culture, ambition, advice, AI risk]
 coverage: "Watch 0.3.2 local engine; English auto captions read in full; selected on-screen visuals checked; audio not heard"
-processing_status: "unprocessed"
+processing_status: "processed"
 ---
 
 # Sam Altman On AI Revolution, Superintelligence & Future Of Humanity
@@ -27,7 +27,7 @@ processing_status: "unprocessed"
 | Duration | 68:00 |
 | Captured | 2026-12-04 |
 | Category | entrepreneurship |
-| Processing status | unprocessed |
+| Processing status | processed |
 
 ## Coverage and provenance
 

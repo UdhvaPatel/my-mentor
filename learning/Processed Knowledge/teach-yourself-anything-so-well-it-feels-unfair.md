@@ -69,7 +69,8 @@ The video uses 20 minutes a day as an example of a sustainable commitment. That 
 ## Related concept
 
 - [Feedback loops: test and update from outside evidence](../Concepts/feedback-loops.md)
-- Other concepts to connect as the library grows: retrieval practice, curiosity, prior knowledge, focused practice, teaching to learn, implementation intentions, and information overload.
+- [Implementation intentions: decide the cue and action in advance](../Concepts/implementation-intentions.md)
+- Other concepts to connect as the library grows: retrieval practice, curiosity, prior knowledge, focused practice, teaching to learn, and information overload.
 
 ## Source links
 
